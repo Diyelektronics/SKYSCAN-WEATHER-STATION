@@ -2,6 +2,9 @@
 ### Live Weather Monitoring for ESP32
 **Created by DIY Elektronics**
 
+<img width="1280" height="720" alt="2026-11-28_13-00-52" src="https://github.com/user-attachments/assets/2ecaad75-16f8-4624-9c56-60ee3a46062f" />
+
+
 SKYSCAN WEATHER STATION is an ESP32-based Wi-Fi weather station featuring a colorful touchscreen dashboard and live weather information retrieved from online weather services.
 
 Designed and developed by **DIY Elektronics**, SKYSCAN brings current weather conditions and a multi-day forecast to a compact, easy-to-use display.
